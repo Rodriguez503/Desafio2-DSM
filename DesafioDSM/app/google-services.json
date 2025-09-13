@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919139031493",
+    "project_id": "login-firebase-16ffb",
+    "storage_bucket": "login-firebase-16ffb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919139031493:android:edb2aa707cde80660b13ac",
+        "android_client_info": {
+          "package_name": "sv.edu.desafiodsm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL8Gptlu2k4rPBrjV6V2QF10bl4R1bSxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
